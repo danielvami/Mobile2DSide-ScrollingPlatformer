@@ -1,0 +1,1 @@
+coin_id = "coin_6";
